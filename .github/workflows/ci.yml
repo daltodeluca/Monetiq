@@ -1,0 +1,33 @@
+name: CI - Build and Test Monetiq API
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: 📥 Checkout código
+      uses: actions/checkout@v4
+
+    - name: 🧰 Configurar .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '8.0.x'
+
+    - name: ⚙️ Restaurar dependências
+      run: dotnet restore Monetiq.sln
+
+    - name: 🏗️ Compilar
+      run: dotnet build Monetiq.sln --no-restore -c Release
+
+    - name: 🧪 Executar testes
+      run: dotnet test Monetiq.sln --no-build --verbosity normal
+
+    # (Opcional) Validação de Migrations
+    - name: 🧱 Verificar migrations
+      run: dotnet ef migrations script -p Monetiq.Infrastructure -s Monetiq.API --no-build
