@@ -1,0 +1,35 @@
+# Compiled source #
+###################
+bin/
+obj/
+
+# User-specific files #
+#######################
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+.vs/
+
+# Build Results
+[Bb]uild/
+[Ll]og/
+[Tt]est[Rr]esult*/
+
+# Dependency directories
+node_modules/
+packages/
+
+# EF Core
+Migrations/
+
+# Environment
+.env
+appsettings.*.json
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/bin/Debug/net8.0/Monetiq.Domain.deps.json
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/bin/Debug/net8.0/Monetiq.Domain.dll
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/bin/Debug/net8.0/Monetiq.Domain.pdb
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/obj/Debug/net8.0/Monetiq.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/obj/Debug/net8.0/Monetiq.Domain.AssemblyInfoInputs.cache
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/obj/Debug/net8.0/Monetiq.Domain.AssemblyInfo.cs
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/obj/Debug/net8.0/Monetiq.Domain.csproj.CoreCompileInputs.cache
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/obj/Debug/net8.0/Monetiq.Domain.dll
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/obj/Debug/net8.0/refint/Monetiq.Domain.dll
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/obj/Debug/net8.0/Monetiq.Domain.pdb
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Domain/obj/Debug/net8.0/ref/Monetiq.Domain.dll

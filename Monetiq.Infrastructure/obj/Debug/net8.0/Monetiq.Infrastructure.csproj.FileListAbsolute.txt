@@ -1,0 +1,17 @@
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/bin/Debug/net8.0/Monetiq.Infrastructure.deps.json
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/bin/Debug/net8.0/Monetiq.Infrastructure.runtimeconfig.json
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/bin/Debug/net8.0/Monetiq.Infrastructure.dll
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/bin/Debug/net8.0/Monetiq.Infrastructure.pdb
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/bin/Debug/net8.0/Monetiq.Domain.dll
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/bin/Debug/net8.0/Monetiq.Domain.pdb
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/Monetiq.Infrastructure.csproj.AssemblyReference.cache
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/Monetiq.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/Monetiq.Infrastructure.AssemblyInfoInputs.cache
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/Monetiq.Infrastructure.AssemblyInfo.cs
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/Monetiq.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/Monetiq..7DD4BA7A.Up2Date
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/Monetiq.Infrastructure.dll
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/refint/Monetiq.Infrastructure.dll
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/Monetiq.Infrastructure.pdb
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/Monetiq.Infrastructure.genruntimeconfig.cache
+/Users/viniciusdeluca/Repositories/Monetiq/Monetiq.API/Monetiq.Infrastructure/obj/Debug/net8.0/ref/Monetiq.Infrastructure.dll

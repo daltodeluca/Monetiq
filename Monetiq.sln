@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Monetiq.API", "Monetiq.API\Monetiq.API.csproj", "{5B718577-BD95-4636-B415-1D0718B5676A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Monetiq.Domain", "Monetiq.Domain\Monetiq.Domain.csproj", "{765F46A5-D2B6-4416-B201-FE71D3CED413}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Monetiq.Application", "Monetiq.Application\Monetiq.Application.csproj", "{33CC4544-C143-469F-9B78-249CFF000FC1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Monetiq.Infrastructure", "Monetiq.Infrastructure\Monetiq.Infrastructure.csproj", "{D0B53A2A-16AC-4E95-9426-168B10281120}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B718577-BD95-4636-B415-1D0718B5676A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B718577-BD95-4636-B415-1D0718B5676A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B718577-BD95-4636-B415-1D0718B5676A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B718577-BD95-4636-B415-1D0718B5676A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{765F46A5-D2B6-4416-B201-FE71D3CED413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{765F46A5-D2B6-4416-B201-FE71D3CED413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{765F46A5-D2B6-4416-B201-FE71D3CED413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{765F46A5-D2B6-4416-B201-FE71D3CED413}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33CC4544-C143-469F-9B78-249CFF000FC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33CC4544-C143-469F-9B78-249CFF000FC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33CC4544-C143-469F-9B78-249CFF000FC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33CC4544-C143-469F-9B78-249CFF000FC1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0B53A2A-16AC-4E95-9426-168B10281120}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0B53A2A-16AC-4E95-9426-168B10281120}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0B53A2A-16AC-4E95-9426-168B10281120}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0B53A2A-16AC-4E95-9426-168B10281120}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
